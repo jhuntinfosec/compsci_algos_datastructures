@@ -1403,13 +1403,21 @@ def main() -> None:
 
     write(ROOT / ".gitignore", dedent('''
         .DS_Store
+        Thumbs.db
         .venv/
+        venv/
         __pycache__/
+        *.pyc
+        *.pyo
+        *.pyd
         .pytest_cache/
         .ruff_cache/
         .marimo/
+        __marimo__/
+        **/__marimo__/
+        .vscode/
+        .idea/
         sources/*.pdf
-        *.pyc
     ''').lstrip())
     write(ROOT / "pyproject.toml", dedent('''
         [project]

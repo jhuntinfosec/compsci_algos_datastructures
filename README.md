@@ -12,31 +12,18 @@ uv sync
 
 ## Work Through a Module
 
-The repository has a series of modules (e.g., `01_big_o`, `02_binary_search`, etc.) located in the `modules/` directory.
-
-To work through a specific module (for example, `02_binary_search`), follow this workflow:
-
-1. **Read the Guide:** Open the marimo notebook for the lesson, which explains and visualizes the concepts.
-   ```bash
-   uv run marimo edit modules/02_binary_search/guide.py
-   ```
-2. **Write Code:** Open the exercise implementation file in your IDE and fill out the `TODO`s.
-   ```text
-   modules/02_binary_search/exercise_impl.py
-   ```
-3. **Test Your Work:** Run the test suite targeting your student implementation file to see if your code is correct.
-   ```bash
-   MODULE_UNDER_TEST=exercise_impl uv run pytest modules/02_binary_search/tests
-   ```
-
-### Check the Solution (Optional)
-
-If you get stuck or want to compare your work to the reference implementation, you can run the solution guide and its tests:
+Use marimo for the lesson and your IDE or text editor for the student implementation file.
 
 ```bash
+uv run marimo edit modules/02_binary_search/guide.py
+# In your editor, implement TODOs in:
+# modules/02_binary_search/exercise_impl.py
+MODULE_UNDER_TEST=exercise_impl uv run pytest modules/02_binary_search/tests
 uv run marimo run modules/02_binary_search/solution.py
 uv run pytest modules/02_binary_search/tests
 ```
+
+The marimo guide explains and visualizes the concept. The `exercise_impl.py` file is where students write code. The tests can target the student file or the reference solution.
 
 ## Curriculum
 
