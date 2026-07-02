@@ -13,4 +13,6 @@ __marimo__/
 **/__marimo__/
 .vscode/
 .idea/
+.claude/settings.local.json
+dist/
 sources/*.pdf
